@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { Minus, Plus, ShoppingBag, Trash2 } from "lucide-react";
 import { useState } from "react";
 import { useCart } from "../context/CartContext";
@@ -18,28 +18,7 @@ function CartPage() {
     const total = subtotal + tax;
     // Order placed screen
     if (placed) {
-        return (
-            <div className="min-h-screen bg-slate-50 px-4">
-                <div className="mx-auto flex min-h-[calc(100vh-4rem)] max-w-xl flex-col items-center justify-center text-center">
-                    <div className="flex h-16 w-16 items-center justify-center rounded-full bg-orange-100">
-                        <ShoppingBag className="h-8 w-8 text-orange-500" />
-                    </div>
-
-                    <h1 className="mt-6 text-3xl font-bold text-slate-900">
-                        Order Placed!
-                    </h1>
-
-                    <p className="mt-3 max-w-md text-slate-500">
-                        Thank you for your order. Your food is being prepared and will be
-                        ready shortly.
-                    </p>
-
-                    <Link to="/" className="mt-8 inline-flex items-center justify-center rounded-xl bg-orange-500 px-6 py-3 text-sm font-semibold text-white transition hover:bg-orange-600">
-                        Order Something Else
-                    </Link>
-                </div>
-            </div>
-        );
+        navigate
     }
 
     return (

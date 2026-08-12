@@ -6,6 +6,7 @@ import { Routes, Route, BrowserRouter } from 'react-router-dom'
 import './App.css'
 import MenuPage from './pages/Menus'
 import CartPage from './pages/Cart'
+import OrderStatus from './pages/OrderStatus'
 
 function App() {
 
@@ -15,6 +16,7 @@ function App() {
         <Routes>
           <Route path="/" element={<MenuPage />} />
           <Route path="/cart" element={<CartPage />} />
+          <Route path="/order-status" element={<OrderStatus />} />
         </Routes>
       </BrowserRouter>
     </>
