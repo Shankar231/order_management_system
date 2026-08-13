@@ -7,6 +7,7 @@ import './App.css'
 import MenuPage from './pages/Menus'
 import CartPage from './pages/Cart'
 import OrderStatus from './pages/OrderStatus'
+import Login from './pages/Login'
 
 function App() {
 
@@ -14,7 +15,8 @@ function App() {
     <>
       <BrowserRouter>
         <Routes>
-          <Route path="/" element={<MenuPage />} />
+          <Route path="/" element={<Login />} />
+          <Route path="/menu" element={<MenuPage />} />
           <Route path="/cart" element={<CartPage />} />
           <Route path="/order-status" element={<OrderStatus />} />
         </Routes>

@@ -20,7 +20,7 @@ const menuItems = [
         id: "classic-burger",
         name: "Classic Cheeseburger",
         description:
-            "Grilled beef patty, aged cheddar, lettuce, tomato, pickles, and house sauce on a toasted brioche bun.",
+            "Grilled patty, aged cheddar, lettuce, tomato, pickles, and house sauce on a toasted brioche bun.",
         price: 330,
         image: burgerImg,
         tags: ["Bestseller"],
